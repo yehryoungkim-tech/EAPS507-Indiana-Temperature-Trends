@@ -80,6 +80,7 @@ pure_eval==0.2.4
 pycparser==3.12
 Pygments==2.21.0
 pyparsing==3.3.3
+pyshp==3.2.0
 pytest==9.2.0
 python-dateutil==4.0.0
 python-json-logger==4.2.0
@@ -93,6 +94,7 @@ rfc3987-syntax==1.1.0
 rpds-py==2026.9.1
 scipy==1.18.1
 Send2Trash==2.2.0
+shapely==2.2.0
 six==1.17.0
 soupsieve==4.1.5
 stack-data==0.6.3

@@ -187,3 +187,15 @@ cython_debug/
 # NOAA climate datasets
 data/*.nc
 data/*.nc4
+data/*.zip
+data/cb_2024_us_state_500k/
+
+
+
+
+.ipynb_checkpoints/
+
+
+
+# macOS files
+.DS_Store
